@@ -107,6 +107,13 @@ The form asks for a name, an email (bestwiets@outlook.com) and a sample article.
 
 | Datum | Site | Kontakt | Artikel | Antwort | Link live? |
 |---|---|---|---|---|---|
-| | Hanf Magazin | info@hanf-magazin.com | DE #3 | | |
-| | Hanf Journal | info@sowjet.de | DE #2 | | |
-| | Newsweed | form | FR #1 | | |
+| 2026-12-10 | Hanf Magazin | info@hanf-magazin.com | DE #3 | | |
+| 2026-12-10 | Hanf Journal | info@sowjet.de | DE #2 | | |
+| 2026-12-10 | Mary Jane Austria | hello@maryjaneaustria.at | new: "Terpene einfach erklärt" or "Cannabis-Sorten richtig lesen" (write on acceptance) | | |
+| 2026-12-10 | CannabisBlog.eu (Jonas) | info@cannabisblog.eu | new: "Amnesia Haze – wie eine Sorte Amsterdam prägte" or "Haschisch-Sorten erklärt" (write on acceptance) | | |
+| 2026-12-10 | CannaTommy (NL) | contact form cannatommy.com/contact-8 | new: "Wiet goed bewaren: smaak, terpenen en werking" (write on acceptance) | | |
+| 2026-12-10 | CNNBS.nl | contact form cnnbs.nl/contact (reCAPTCHA, owner submits) | new: "Hasjsoorten uitgelegd: Beldia, Blonde, Dry Sift, Ice-o-lator" (write on acceptance) | | |
+| 2026-12-10 | Newsweed | form | FR #1 (form limit 2,000 characters: sent pitch + outline + quote; email the full text if they reply) | | |
+
+**Follow-up date:** 2026-12-15, once per site with no reply (template above).
+**Unused for later:** redaktion@hanfjournal.de (Hanf Journal editors; use only for the follow-up, not a second pitch), CannaVision (B2B, mail@cannavision.eu / rn@cannavision.eu: industry news, weak fit), Canava.ch (no contact email found). Skipped: Le Cannabiste (CBD only, paid ads only), Legaliser.net (rules ban sellers), As the Bird Flies (businesses = paid), Wiet-Info.nl (sponsored by a rival headshop, no contact), Testeur de CBD (paid placements), French CBD annuaires (CBD Maps, Livraison de CBD, Weed N Cake: CBD shops only), shop blogs (Hanfgarten, Weed.de, Mr-Hanf).
