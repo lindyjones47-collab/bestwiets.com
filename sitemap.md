@@ -1,6 +1,6 @@
 # WietStore (bestwiets.com) — site map
 
-Every public page of bestwiets.com, grouped by topic, with its purpose and language. Each entry links the canonical HTML page and its Markdown copy (same content, generated from the same data); prices, stock and delivery terms on the HTML pages are authoritative. Generated from the same source data as the website (431 pages).
+Every public page of bestwiets.com, grouped by topic, with its purpose and language. Each entry links the canonical HTML page and its Markdown copy (same content, generated from the same data); prices, stock and delivery terms on the HTML pages are authoritative. Generated from the same source data as the website (433 pages).
 
 ## Main pages
 
@@ -562,3 +562,10 @@ Articles about strains, buying, payment and delivery.
 
 - [Acheter du weed en ligne en Belgique : le guide | WietStore](https://bestwiets.com/acheter-weed-en-ligne-belgique) · [Markdown](https://bestwiets.com/acheter-weed-en-ligne-belgique.md) — Comment acheter du weed et du haschich en ligne en Belgique : qualité, paiement sécurisé et livraison discrète, étape par étape. _(Français)_
 - [Cannabis premium en Belgique : comment reconnaître la qualité | WietStore](https://bestwiets.com/cannabis-premium-belgique) · [Markdown](https://bestwiets.com/cannabis-premium-belgique.md) — Tout sur le cannabis premium en Belgique : à quoi reconnaître la vraie qualité, comment choisir et où commander en toute discrétion. _(Français)_
+
+## Other pages
+
+Remaining public pages.
+
+- [Rücksendungen & Erstattungen | WietStore](https://bestwiets.com/de/returns) · [Markdown](https://bestwiets.com/de/returns.md) — Rückgabe- und Erstattungsrichtlinie von WietStore: So meldest du eine beschädigte oder falsche Bestellung und das kannst du erwarten. _(Deutsch)_
+- [AGB – Allgemeine Geschäftsbedingungen | WietStore](https://bestwiets.com/de/voorwaarden) · [Markdown](https://bestwiets.com/de/voorwaarden.md) — Die Allgemeinen Geschäftsbedingungen von WietStore: Bestellung, Zahlung, Lieferung, Altersanforderungen und Datenschutz. Bitte vor der Bestellung lesen. _(Deutsch)_

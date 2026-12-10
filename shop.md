@@ -1,6 +1,6 @@
 # Wiet, Hasj & Cali Weed Kopen – Online Cannabis Shop | WietStore
 
-> Canonical page: https://bestwiets.com/shop · Language: Nederlands · Updated: 2026-11-12 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/shop · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Bekijk het volledige assortiment: wiet, hasj, cali weed, gruis en wietolie. Online bestellen en discreet bezorgd in Nederland, België en Duitsland.
 
@@ -155,3 +155,23 @@ Klik op een product voor de volledige beschrijving, THC-gehalte, smaak en effect
 - [Dealers Choice Kit kopen](https://bestwiets.com/product/dealers-choice-kit) — €259.99
 - [Superior Blunt Voorgedraaide Joints kopen](https://bestwiets.com/product/superior-blunt-prerolls) — vanaf €19.99
 - [Purple Kinky Kush Voorgedraaide Joints kopen](https://bestwiets.com/product/purple-kinky-kush-prerolls) — vanaf €19.99
+
+## Ons assortiment
+
+**Wiet:** Van klassiekers als [Amnesia Haze](https://bestwiets.com/product/amnesia-haze), [White Widow](https://bestwiets.com/product/white-widow) en [Super Silver Haze](https://bestwiets.com/product/super-silver-haze) tot moderne hybrides als [Gelato 41](https://bestwiets.com/product/gelato-41) en [Wedding Cake](https://bestwiets.com/product/wedding-cake). Je bestelt per gram, vanaf 3 gram.
+
+**Cali weed:** Californische premium-soorten met hoge THC-waarden. Lees meer in [wat is cali weed?](https://bestwiets.com/wat-is-cali-weed)
+
+**Pre-rolls:** Handgerolde joints, per stuk of in voordeelpakketten: bekijk alle [voorgedraaide joints](https://bestwiets.com/prerolls).
+
+**Hasj:** Van traditionele Marokkaanse hasj zoals Beldia en Blonde Maroc tot polm en dry sift. Het verschil lees je in [verschil tussen hasj en wiet](https://bestwiets.com/verschil-hasj-en-wiet).
+
+**Gruis en Lil Buds:** Voorgemalen, rookklare wiet en kleinere toppen tegen een voordeligere prijs.
+
+**Wietolie en concentraten:** THC-olie, hasjolie en BHO voor ervaren gebruikers.
+
+**Accessoires:** Vloeitjes en tips voor het draaien van je joint.
+
+## Prijzen en bezorging
+
+Bij wiet betaal je bij elk gewicht dezelfde prijs per gram; je kiest zelf tussen 3 en 100 gram. Bezorgkosten: Amsterdam €10, rest van Nederland €15, overige Europese landen €20. De minimale bestelwaarde is €100. Twijfel je welke soort bij je past? Lees [de beste wietsoorten van 2026](https://bestwiets.com/beste-wietsoorten-2026) of volg de [bestelhandleiding](https://bestwiets.com/bestelhandleiding).

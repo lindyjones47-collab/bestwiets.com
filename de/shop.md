@@ -1,6 +1,6 @@
 # Gras, Haschisch & Cali Weed kaufen | Cannabis Shop – WietStore
 
-> Canonical page: https://bestwiets.com/de/shop · Language: Deutsch · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/de/shop · Language: Deutsch · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Entdecke das gesamte Sortiment: Gras, Haschisch, Cali Weed, Gruis und Öl. Online bestellen und diskret geliefert in NL, Belgien und Deutschland.
 
@@ -155,3 +155,23 @@ Klicke auf ein Produkt für die vollständige Beschreibung, THC-Gehalt, Geschmac
 - [Dealers Choice Kit kaufen](https://bestwiets.com/de/product/dealers-choice-kit) — €259.99
 - [Superior Blunt Voorgedraaide Joints kaufen](https://bestwiets.com/de/product/superior-blunt-prerolls) — ab €19.99
 - [Purple Kinky Kush Voorgedraaide Joints kaufen](https://bestwiets.com/de/product/purple-kinky-kush-prerolls) — ab €19.99
+
+## Unser Sortiment
+
+**Gras:** Von Klassikern wie [Amnesia Haze](https://bestwiets.com/de/product/amnesia-haze), [White Widow](https://bestwiets.com/de/product/white-widow) und [Super Silver Haze](https://bestwiets.com/de/product/super-silver-haze) bis zu modernen Hybriden wie [Gelato 41](https://bestwiets.com/de/product/gelato-41) und [Wedding Cake](https://bestwiets.com/de/product/wedding-cake). Du bestellst pro Gramm, ab 3 Gramm.
+
+**Cali Weed:** Kalifornische Premium-Sorten mit hohem THC-Gehalt. Mehr dazu in [Cali Weed kaufen](https://bestwiets.com/cali-weed-kaufen).
+
+**Vorgerollte Joints:** Handgedrehte Pre-Rolls, einzeln oder im Vorteilspaket. Tipps findest du in [vorgerollte Joints kaufen](https://bestwiets.com/vorgerollte-joints-kaufen-deutschland).
+
+**Haschisch:** Von traditionellem marokkanischem Haschisch wie Beldia und Blonde Maroc bis zu Pollen und Dry Sift. Mehr dazu in [Haschisch kaufen: Sorten & Qualität](https://bestwiets.com/haschisch-kaufen-sorten-qualitaet).
+
+**Gruis und Lil Buds:** Vorgemahlenes, rauchfertiges Gras und kleinere Blüten zum günstigeren Preis.
+
+**THC-Öl und Konzentrate:** THC-Öl, Haschischöl und BHO für erfahrene Konsumenten.
+
+**Zubehör:** Blättchen und Tips zum Drehen deines Joints.
+
+## Preise und Versand
+
+Bei Gras zahlst du bei jedem Gewicht denselben Preis pro Gramm; du wählst selbst zwischen 3 und 100 Gramm. Versand nach Deutschland, Österreich, in die Schweiz und andere europäische Länder: €20. Mindestbestellwert: €100. Unsicher, welche Sorte zu dir passt? Lies [Indica, Sativa & Hybride](https://bestwiets.com/indica-sativa-hybride-unterschied) oder [THC-Gehalt erklärt](https://bestwiets.com/thc-gehalt-erklaert).

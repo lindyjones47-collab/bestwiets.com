@@ -49,6 +49,41 @@ ATTR_DE = json.loads(re.search(r"const ATTR_DE = (\{.*?\});\n", TEMPLATE, re.S).
 CAT_DE = json.loads(re.search(r"const CAT_DE = (\{.*?\});\n", TEMPLATE, re.S).group(1))
 CHROME_DE = json.loads(re.search(r"const _CHROME_DE = (\{.*?\});\n", TEMPLATE, re.S).group(1))
 
+def _src_json(name):
+    return json.loads(re.search(r"const %s = (\{.*?\});\n" % name, TEMPLATE, re.S).group(1))
+DE_HOME, SHOP_TEXT, RETURNS, TERMS, SEO_DE = (_src_json(n) for n in ("DE_HOME", "SHOP_TEXT", "RETURNS", "TERMS", "SEO_DE"))
+DE_PAGES = ["returns", "voorwaarden"]          # German-only localized pages (/de/returns, /de/voorwaarden)
+def _alts_de_page(key):
+    return [("nl", "/" + key), ("de", "/de/" + key), ("x-default", "/" + key)]
+def _returns_body(lg):
+    r = RETURNS.get(lg, RETURNS["nl"])
+    return ('<section class="pr"><h1>%s%s</h1><p>%s</p><h2>%s</h2><ol>%s</ol><h2>%s</h2>%s<h2>%s</h2><p>%s</p></section>' % (
+        r["h1"][0], r["h1"][1], r["intro"], r["steps_h2"], "".join("<li><strong>%s</strong> %s</li>" % (a, b) for a, b in r["steps"]),
+        r["cards_h2"], "".join("<h3>%s</h3><p>%s</p>" % (a, b) for a, b in r["cards"]), r["help_h2"], r["help"]))
+def _terms_body(lg):
+    t = TERMS.get(lg, TERMS["nl"])
+    return ('<section class="pr"><h1>%s%s</h1><p>%s</p>%s</section>' % (t["h1"][0], t["h1"][1], t["intro"],
+        "".join("<h2>%s</h2>%s" % (esc(a), "".join("<p>%s</p>" % esc(p) for p in ps)) for a, ps in t["arts"])))
+def _shop_text(lg):
+    t = SHOP_TEXT.get(lg)
+    if not t:
+        return ""
+    return "<h2>%s</h2>%s<h2>%s</h2><p>%s</p>" % (t["h2"], "".join("<p><strong>%s:</strong> %s</p>" % (a, b) for a, b in t["items"]), t["price_h2"], t["price"])
+def _de_home_body():
+    d = DE_HOME
+    cities = [c for c in CITY if c["c"] == "de"][:12]
+    return ('<section class="pr"><h1>Cannabis online kaufen &amp; bestellen</h1><p>%s</p><ul>%s</ul><h2>%s</h2><ol>%s</ol>%s<h2>%s</h2><ul>%s</ul>'
+            '<h2>Beliebte Sorten</h2>%s<p><a href="/de/shop">Alle Produkte ansehen &rarr;</a></p>'
+            '<h2>%s</h2><p>%s</p><p>%s</p><p>%s</p><h2>Ratgeber</h2><ul class="pr-list">%s</ul><h2>%s</h2>%s<p>%s</p></section>') % (
+        d["intro"], "".join("<li><strong>%s:</strong> %s</li>" % (c[1], c[2]) for c in d["cards"]),
+        d["steps_h2"], "".join("<li><strong>%s:</strong> %s</li>" % (a, b) for a, b in d["steps"]),
+        "".join("<h2>%s</h2><p>%s</p>" % (a, b) for a, b in d["sections"]),
+        d["why_h2"], "".join("<li>%s</li>" % x for x in d["why"]),
+        _product_links([p for p in PRODUCTS if p.get("stock") == "In stock" and p.get("cat") in ("Flower", "Cali", "Prerolls", "Hash")][:12], lang="de"),
+        d["cities_h2"], d["cities_intro"], " &middot; ".join('<a href="/%s">%s</a>' % (esc(c["s"]), esc(c["n"])) for c in cities), d["cities_more"],
+        "".join('<li><a href="/%s">%s</a></li>' % (esc(b["slug"]), esc(b["title"])) for b in BLOG if b.get("lang") == "de"),
+        d["faq_h2"], "".join("<h3>%s</h3><p>%s</p>" % (q, a) for q, a in d["faq"]), d["note"])
+
 def product_meta_desc_de(p):  # mirrors _metaDescDe() in index.html
     first = DESC_DE.get(p["slug"], p["desc"]).split(". ")[0].strip().rstrip(".")
     md = "%s kaufen bei WietStore. %s. Diskret geliefert nach Deutschland, Österreich & in die Schweiz." % (p["name"], first)
@@ -505,11 +540,17 @@ def _country_links(lang="nl"):
     return '<p class="pr-countries"><strong>%s:</strong> %s</p>' % (lbl, lis)
 
 def page_body(key, lang="nl"):
+    if key == "returns":
+        return _returns_body(lang)
+    if key == "voorwaarden":
+        return _terms_body(lang)
+    if key == "home" and lang == "de":
+        return _de_home_body()
     h1, paras = PAGE_CONTENT[lang][key]
     html = '<section class="pr"><h1>%s</h1>' % h1
     html += "".join("<p>%s</p>" % para for para in paras)
     if key == "shop":
-        html += _product_links(lang=lang)
+        html += _product_links(lang=lang) + _shop_text(lang)
     elif key == "blog":
         html += _article_links()
     elif key == "home":
@@ -537,7 +578,7 @@ for key, (path, title, desc) in PAGES.items():
                        "mainEntity": [{"@type": "Question", "name": q,
                                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]})
     out = "index.html" if key == "home" else "%s.html" % key
-    alts = alts_for(key) if key in LOC_PAGES else None
+    alts = alts_for(key) if key in LOC_PAGES else (_alts_de_page(key) if key in DE_PAGES else None)
     write_route(out, title, desc, path, OG_DEFAULT, jsonld, alts, body=page_body(key, "nl"))
     urls.append((path, TODAY, "1.0" if key == "home" else ("0.9" if key == "shop" else "0.6")))
 
@@ -547,8 +588,19 @@ for lang in ("en", "de"):
         title, desc = LOC_META[lang][key]
         path = loc_url(lang, key)
         out = "%s/index.html" % lang if key == "home" else "%s/%s.html" % (lang, key)
-        write_route(out, title, desc, path, OG_DEFAULT, [], alts_for(key), lang=lang, body=page_body(key, lang))
+        _ld = []
+        if lang == "de" and key == "home":
+            _ld = [{"@context": "https://schema.org", "@type": "FAQPage",
+                    "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in DE_HOME["faq"]]}]
+        write_route(out, title, desc, path, OG_DEFAULT, _ld, alts_for(key), lang=lang, body=page_body(key, lang))
         urls.append((path, TODAY, "0.8" if key in ("home", "shop") else "0.5"))
+# German versions of returns + terms (/de/returns, /de/voorwaarden)
+for key in DE_PAGES:
+    title, desc = SEO_DE[key]
+    write_route("de/%s.html" % key, title, desc, "/de/" + key, OG_DEFAULT,
+                [crumb([("Startseite", "/de/"), (title.split(" | ")[0], "/de/" + key)])],
+                _alts_de_page(key), lang="de", body=page_body(key, "de"))
+    urls.append(("/de/" + key, TODAY, "0.4"))
 
 # Belgium country landing pages (regional hreflang nl-BE / fr-BE)
 COUNTRY_ALTS = [("nl-BE", "/be"), ("fr-BE", "/fr"), ("de-DE", "/de/cannabis-kaufen-deutschland"),
