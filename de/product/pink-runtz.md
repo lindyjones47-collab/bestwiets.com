@@ -1,6 +1,6 @@
 # Pink Runtz kaufen – ab €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/de/product/pink-runtz · Language: Deutsch · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/de/product/pink-runtz · Language: Deutsch · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Pink Runtz kaufen bei WietStore. Pink Runtz ist ein beliebter Phänotyp aus der Runtz-Linie, geschätzt für sein bonbonartig süßes Profil und die…
 
@@ -8,7 +8,7 @@ Pink Runtz kaufen bei WietStore. Pink Runtz ist ein beliebter Phänotyp aus der 
 
 # Pink Runtz kaufen
 
-![Pink Runtz kaufen](https://bestwiets.com/images/2026/06/Pink-runtz.png)
+![Pink Runtz kaufen](https://bestwiets.com/images/2026/06/Pink-runtz.jpg)
 
 **ab €42.00** · Gras (Blüten) · Auf Lager
 

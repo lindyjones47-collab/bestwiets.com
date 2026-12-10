@@ -1,6 +1,6 @@
 # Glitter Bomb kopen – vanaf €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/product/glitter-bomb · Language: Nederlands · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/product/glitter-bomb · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Glitter Bomb kopen bij WietStore. Glitter Bomb is een hybride met een opvallend glinsterende trichoomlaag — vandaar de naam. Discreet bezorgd in NL,…
 
@@ -8,7 +8,7 @@ Glitter Bomb kopen bij WietStore. Glitter Bomb is een hybride met een opvallend 
 
 # Glitter Bomb kopen
 
-![Glitter Bomb kopen](https://bestwiets.com/images/2025/07/Glitter-bomb.png)
+![Glitter Bomb kopen](https://bestwiets.com/images/2025/07/Glitter-bomb.jpg)
 
 **vanaf €42.00** · Flower · Op voorraad
 

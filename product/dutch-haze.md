@@ -1,6 +1,6 @@
 # Dutch Haze kopen – vanaf €30.00 | WietStore
 
-> Canonical page: https://bestwiets.com/product/dutch-haze · Language: Nederlands · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/product/dutch-haze · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Dutch Haze kopen bij WietStore. Dutch Haze is een Nederlandse haze-selectie met de typische frisse, kruidige smaak en heldere sativa-werking. Discreet…
 
@@ -8,7 +8,7 @@ Dutch Haze kopen bij WietStore. Dutch Haze is een Nederlandse haze-selectie met 
 
 # Dutch Haze kopen
 
-![Dutch Haze kopen](https://bestwiets.com/images/2023/08/Dutch-Haze.png)
+![Dutch Haze kopen](https://bestwiets.com/images/2023/08/Dutch-Haze.jpg)
 
 **vanaf €30.00** · Flower · Op voorraad
 

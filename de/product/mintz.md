@@ -1,6 +1,6 @@
 # Mintz kaufen – ab €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/de/product/mintz · Language: Deutsch · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/de/product/mintz · Language: Deutsch · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Mintz kaufen bei WietStore. Mintz ist ein Hybrid mit auffallend minzig-süßem Geschmacksprofil, ein Nachkomme der Cookies-Familie. Diskret geliefert nach…
 
@@ -8,7 +8,7 @@ Mintz kaufen bei WietStore. Mintz ist ein Hybrid mit auffallend minzig-süßem G
 
 # Mintz kaufen
 
-![Mintz kaufen](https://bestwiets.com/images/2026/06/Mintz.png)
+![Mintz kaufen](https://bestwiets.com/images/2026/06/Mintz.jpg)
 
 **ab €42.00** · Gras (Blüten) · Auf Lager
 

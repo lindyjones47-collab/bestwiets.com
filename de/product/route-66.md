@@ -1,6 +1,6 @@
 # Route 66 kaufen – ab €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/de/product/route-66 · Language: Deutsch · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/de/product/route-66 · Language: Deutsch · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Route 66 kaufen bei WietStore. Route 66 ist ein sativadominanter Hybrid mit komplexem Geschmack: eine Mischung aus Diesel, Zitrus und süßen Kräutern.…
 
@@ -8,7 +8,7 @@ Route 66 kaufen bei WietStore. Route 66 ist ein sativadominanter Hybrid mit komp
 
 # Route 66 kaufen
 
-![Route 66 kaufen](https://bestwiets.com/images/2026/06/Route-66.png)
+![Route 66 kaufen](https://bestwiets.com/images/2026/06/Route-66.jpg)
 
 **ab €42.00** · Gras (Blüten) · Auf Lager
 

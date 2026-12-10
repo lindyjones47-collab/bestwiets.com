@@ -1,6 +1,6 @@
 # De beste wietsoorten van 2026 | WietStore
 
-> Canonical page: https://bestwiets.com/beste-wietsoorten-2026 · Language: Nederlands · Updated: 2026-07-28 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/beste-wietsoorten-2026 · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Van Amnesia Haze tot Cali-toppers: ontdek de populairste en beste wietsoorten van 2026 en welke bij jou past.
 
@@ -8,7 +8,7 @@ Van Amnesia Haze tot Cali-toppers: ontdek de populairste en beste wietsoorten va
 
 # De beste wietsoorten van 2026
 
-![De beste wietsoorten van 2026](https://bestwiets.com/images/2026/06/Tropicana-Cookies.png)
+![De beste wietsoorten van 2026](https://bestwiets.com/images/2026/06/Tropicana-Cookies.jpg)
 
 Op zoek naar de beste wietsoorten van dit jaar? We zetten de populairste strains van 2026 voor je op een rij, met aandacht voor smaak, effect en THC-gehalte – zodat je makkelijk de juiste keuze maakt.
 

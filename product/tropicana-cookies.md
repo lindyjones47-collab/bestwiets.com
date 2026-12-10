@@ -1,6 +1,6 @@
 # Tropicana Cookies kopen – vanaf €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/product/tropicana-cookies · Language: Nederlands · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/product/tropicana-cookies · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Tropicana Cookies kopen bij WietStore. Tropicana Cookies is een sativa-dominante kruising van Tangie en Girl Scout Cookies, beroemd om zijn intens…
 
@@ -8,7 +8,7 @@ Tropicana Cookies kopen bij WietStore. Tropicana Cookies is een sativa-dominante
 
 # Tropicana Cookies kopen
 
-![Tropicana Cookies kopen](https://bestwiets.com/images/2026/06/Tropicana-Cookies.png)
+![Tropicana Cookies kopen](https://bestwiets.com/images/2026/06/Tropicana-Cookies.jpg)
 
 **vanaf €42.00** · Flower · Op voorraad
 

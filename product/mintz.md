@@ -1,6 +1,6 @@
 # Mintz kopen – vanaf €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/product/mintz · Language: Nederlands · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/product/mintz · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Mintz kopen bij WietStore. Mintz is een hybride met een opvallend mintig-zoet smaakprofiel, een Cookies-familie nazaat. Discreet bezorgd in NL, België &…
 
@@ -8,7 +8,7 @@ Mintz kopen bij WietStore. Mintz is een hybride met een opvallend mintig-zoet sm
 
 # Mintz kopen
 
-![Mintz kopen](https://bestwiets.com/images/2026/06/Mintz.png)
+![Mintz kopen](https://bestwiets.com/images/2026/06/Mintz.jpg)
 
 **vanaf €42.00** · Flower · Op voorraad
 

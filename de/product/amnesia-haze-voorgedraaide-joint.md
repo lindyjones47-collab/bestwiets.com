@@ -1,6 +1,6 @@
 # Amnesia Haze Voorgedraaide Joint kaufen – €35.00 | WietStore
 
-> Canonical page: https://bestwiets.com/de/product/amnesia-haze-voorgedraaide-joint · Language: Deutsch · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/de/product/amnesia-haze-voorgedraaide-joint · Language: Deutsch · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Amnesia Haze Voorgedraaide Joint kaufen bei WietStore. Der vorgedrehte Amnesia Haze Joint bietet den Komfort eines sofort rauchfertigen Joints, gefüllt…
 
@@ -8,7 +8,7 @@ Amnesia Haze Voorgedraaide Joint kaufen bei WietStore. Der vorgedrehte Amnesia H
 
 # Amnesia Haze Voorgedraaide Joint kaufen
 
-![Amnesia Haze Voorgedraaide Joint kaufen](https://bestwiets.com/images/2019/03/Amnesia-haze-voorgedraaide-joint.png)
+![Amnesia Haze Voorgedraaide Joint kaufen](https://bestwiets.com/images/2019/03/Amnesia-haze-voorgedraaide-joint.jpg)
 
 **€35.00** · Gras (Blüten) · Auf Lager
 

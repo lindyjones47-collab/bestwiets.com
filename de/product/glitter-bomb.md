@@ -1,6 +1,6 @@
 # Glitter Bomb kaufen – ab €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/de/product/glitter-bomb · Language: Deutsch · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/de/product/glitter-bomb · Language: Deutsch · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Glitter Bomb kaufen bei WietStore. Glitter Bomb ist ein Hybrid mit auffallend glitzernder Trichomschicht – daher der Name. Diskret geliefert nach…
 
@@ -8,7 +8,7 @@ Glitter Bomb kaufen bei WietStore. Glitter Bomb ist ein Hybrid mit auffallend gl
 
 # Glitter Bomb kaufen
 
-![Glitter Bomb kaufen](https://bestwiets.com/images/2025/07/Glitter-bomb.png)
+![Glitter Bomb kaufen](https://bestwiets.com/images/2025/07/Glitter-bomb.jpg)
 
 **ab €42.00** · Gras (Blüten) · Auf Lager
 

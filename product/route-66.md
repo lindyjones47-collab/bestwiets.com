@@ -1,6 +1,6 @@
 # Route 66 kopen – vanaf €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/product/route-66 · Language: Nederlands · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/product/route-66 · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Route 66 kopen bij WietStore. Route 66 is een sativa-dominante hybride met een complexe smaak: een mix van diesel, citrus en zoete kruiden. Discreet…
 
@@ -8,7 +8,7 @@ Route 66 kopen bij WietStore. Route 66 is een sativa-dominante hybride met een c
 
 # Route 66 kopen
 
-![Route 66 kopen](https://bestwiets.com/images/2026/06/Route-66.png)
+![Route 66 kopen](https://bestwiets.com/images/2026/06/Route-66.jpg)
 
 **vanaf €42.00** · Flower · Op voorraad
 

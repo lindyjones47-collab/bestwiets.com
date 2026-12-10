@@ -16,7 +16,7 @@ commit. index.html stays the single source of truth.
 import json, math, os, re, datetime, hashlib, html
 
 SITE = "https://bestwiets.com"
-OG_DEFAULT = SITE + "/images/2026/06/Tropicana-Cookies.png"
+OG_DEFAULT = SITE + "/images/2026/06/Tropicana-Cookies.jpg"
 TODAY = datetime.date.today().isoformat()
 PRICE_VALID_UNTIL = "%d-12-31" % (datetime.date.today().year + 1)  # keeps Product offers "fresh" for Google
 
@@ -273,6 +273,8 @@ def seo_block(title, desc, path, og_image, jsonld, alts=None):
         '<meta name="twitter:description" content="%s">' % esc(desc),
         '<meta name="twitter:image" content="%s">' % og_image,
     ]
+    if path in ("/", "/en/"):   # homepage hero background is the LCP element: fetch it early
+        lines.append('<link rel="preload" as="image" href="/images/2026/02/Background-Banner.jpg" fetchpriority="high">')
     for hl, href in (alts or []):
         lines.append('<link rel="alternate" hreflang="%s" href="%s%s">' % (hl, SITE, href))
     for j in jsonld:

@@ -1,6 +1,6 @@
 # Pink Runtz kopen – vanaf €42.00 | WietStore
 
-> Canonical page: https://bestwiets.com/product/pink-runtz · Language: Nederlands · Updated: 2026-11-24 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/product/pink-runtz · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Pink Runtz kopen bij WietStore. Pink Runtz is een populair phenotype uit de Runtz-lijn, geliefd om zijn snoepachtige zoete profiel en kleurrijke,…
 
@@ -8,7 +8,7 @@ Pink Runtz kopen bij WietStore. Pink Runtz is een populair phenotype uit de Runt
 
 # Pink Runtz kopen
 
-![Pink Runtz kopen](https://bestwiets.com/images/2026/06/Pink-runtz.png)
+![Pink Runtz kopen](https://bestwiets.com/images/2026/06/Pink-runtz.jpg)
 
 **vanaf €42.00** · Flower · Op voorraad
 
