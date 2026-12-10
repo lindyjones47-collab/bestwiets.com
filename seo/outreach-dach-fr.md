@@ -1,5 +1,7 @@
 # DACH + France Backlink Outreach Batch — ready to send
 
+> **Ready-to-send personalised emails for Dec 2026:** see [outreach-send-2026-12.md](outreach-send-2026-12.md). Do not claim the shop is "legal" or "within regulations" when pitching German/Austrian/Swiss sites: shipping THC into Germany is not legal there and editors check.
+
 Country-specific outreach for the **Germany / Austria / Switzerland / France** ranking push.
 Companion to [outreach-emails.md](outreach-emails.md) (NL/EN/general) and [backlink-targets.md](backlink-targets.md).
 
@@ -29,7 +31,7 @@ Companion to [outreach-emails.md](outreach-emails.md) (NL/EN/general) and [backl
 
 > Hallo [Name / Team],
 >
-> ich melde mich von **WietStore** (bestwiets.com) — einem in den Niederlanden ansässigen Cannabis-Shop, der Gras, Haschisch und vorgerollte Joints in Amsterdamer Coffeeshop-Qualität diskret nach Deutschland, Österreich und in die Schweiz liefert. Wir arbeiten im Rahmen der jeweils geltenden Vorschriften, mit Fokus auf Produktqualität, diskreten Versand und gute Kundenaufklärung.
+> ich melde mich von **WietStore** (bestwiets.com) — einem in den Niederlanden ansässigen Cannabis-Shop, der Gras, Haschisch und vorgerollte Joints in Amsterdamer Coffeeshop-Qualität diskret nach Deutschland, Österreich und in die Schweiz liefert. Wir legen Wert auf Produktqualität, diskreten Versand und ehrliche Kundenaufklärung.
 >
 > Ich bin auf euren Beitrag über [konkreter Artikel] gestoßen und fand [ein echtes, konkretes Detail] richtig gut — genau deshalb melde ich mich.
 >
@@ -63,7 +65,7 @@ Use for cannabis directories, "Shops"-Listen, Verzeichnisse. Paste into the desc
 
 > Bonjour [nom / équipe],
 >
-> Je vous contacte de la part de **WietStore** (bestwiets.com) — une boutique de cannabis basée aux Pays-Bas qui livre discrètement du weed, du haschich et des joints pré-roulés de qualité coffeeshop d'Amsterdam en France. Nous opérons dans le respect de la réglementation applicable, avec un vrai souci de la qualité des produits, de la discrétion et de l'information des clients.
+> Je vous contacte de la part de **WietStore** (bestwiets.com) — une boutique de cannabis basée aux Pays-Bas qui livre discrètement du weed, du haschich et des joints pré-roulés de qualité coffeeshop d'Amsterdam en France. Nous misons sur la qualité des produits, la discrétion et une information honnête des clients.
 >
 > Je suis tombé(e) sur votre article sur [article précis] et j'ai beaucoup apprécié [un détail concret] — c'est précisément pour cela que je vous écris.
 >
