@@ -54,5 +54,16 @@ WietStore: guides about cannabis strains, quality and storage, with know-how fro
 |---|---|---|---|---|---|---|---|
 | X | @Bestwiets | https://x.com/Bestwiets | ✅ | ⏳ owner uploads | ⏳ owner uploads | ✅ bestwiets.com | Created 2026-12-10, name WietStore, location Nederland. Pinned intro post → /indica-sativa-hybride-unterschied: https://x.com/Bestwiets/status/2131059457056444728. New-account "graduated access" limits reach for now. (An older unrelated account @Liamfitness_88 was logged out, not used.) Avatar/header: X shows them in the editor but doesn't save uploads made by script, so the owner uploads them by hand. |
 | Facebook page | (no username yet) | https://www.facebook.com/profile.php?id=61597421581047 | ✅ | ✅ leaf logo | ✅ WietStore cover | ✅ https://bestwiets.com | Page created 2026-12-10, category "Education website", type Business; marketing emails off. Later: set a username (facebook.com/bestwiets) under Page settings. |
-| Instagram | @bestwiets | https://www.instagram.com/bestwiets/ | ✅ | ✅ leaf logo | n/a | ⏳ owner adds in the mobile app (web blocks link editing) | Created 2026-12-10 (renamed from the auto username), name WietStore. Still personal account: switch to Professional + link to the FB Page in the app. Signed up with a separate Gmail, not bestwiets@outlook.com. |
-| Pinterest | bestwiets | https://www.pinterest.com/bestwiets/ | ✅ About | ⏳ owner uploads | n/a | ✅ https://bestwiets.com | Business account created 2026-12-10, name WietStore (username changed from the auto-generated one). Website NOT yet claimed: add `<meta name="p:domain_verify" content="dc4589a47750bd830dd7bed386021451"/>` to the site `<head>`, deploy, then press "Claim your website" in Settings → Link to Pinterest. No pins yet. |
+| Instagram | @bestwiets | https://www.instagram.com/bestwiets/ | ✅ | ✅ leaf logo | n/a | ✅ https://bestwiets.com (clickable bio link, added by owner in the app 2026-12-10; temporary bio text line removed) | Created 2026-12-10 (renamed from the auto username), name WietStore. Professional account ✅ (category Education, confirmed on profile 2026-12-10); Connected to the WietStore Facebook Page (owner, in the app). Signed up with a separate Gmail, not bestwiets@outlook.com. |
+| Pinterest | bestwiets | https://www.pinterest.com/bestwiets/ | ✅ About | ⏳ owner uploads | n/a | ✅ https://bestwiets.com | Business account created 2026-12-10, name WietStore (username changed from the auto-generated one). Website claimed by owner 2026-12-10 (meta tag deployed in commit 5664a45). Board: "Cannabis-Guides". |
+
+## Posts log
+
+| Date | Topic | Platform | URL | Links to |
+|---|---|---|---|---|
+| 2026-12-10 | THC-Gehalt erklärt (DE), branded card image | Facebook | https://www.facebook.com/photo/?fbid=122097772773580719 | /thc-gehalt-erklaert (in text) |
+| 2026-12-10 | THC-Gehalt erklärt | X | https://x.com/Bestwiets/status/2131118343583326369 | /thc-gehalt-erklaert |
+| 2026-12-10 | THC-Gehalt erklärt | Instagram | https://www.instagram.com/bestwiets/p/Dgx-eC-iYCM/ | "Link in Bio" (bestwiets.com) |
+| 2026-12-10 | THC-Gehalt erklärt (2:3 pin) | Pinterest | https://de.pinterest.com/pin/228346643604286462/ | /thc-gehalt-erklaert (Pinterest adds utm tags) |
+
+Card images are drawn in the browser from the favicon leaf (1080×1350 for FB/X/IG, 1080×1620 for Pinterest). Next topic ideas from existing guides: /indica-sativa-hybride-unterschied, /vorgerollte-joints-lagerung-frische, /haschisch-kaufen-sorten-qualitaet, /cali-weed-kaufen.
