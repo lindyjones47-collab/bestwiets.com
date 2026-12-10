@@ -1,8 +1,17 @@
 # Wiet Kopen & Online Bestellen | Cannabis & Hasj Bezorgd – WietStore
 
-> Canonical page: https://bestwiets.com/ · Language: Nederlands · Updated: 2026-11-12 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/ · Language: Nederlands · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Wiet online kopen bij WietStore: premium cannabis, hasj en wietolie. Discreet bezorgd in NL, België & Duitsland. Betaal met bank, Bitcoin of USDT.
+
+WIET KOPEN BIJ WIETSTORE | BESTWIET
+
+WIET KOPEN
+
+        ![](https://bestwiets.com/images/brand-logo.png)
+        WIETSTORE
+
+Wiet & Hasj | 100% Amsterdamse Coffeeshopkwaliteit | Veilig & Discreet Bezorgd
 
 # Wiet kopen en online bestellen bij WietStore
 

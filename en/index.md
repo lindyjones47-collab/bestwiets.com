@@ -1,8 +1,17 @@
 # Buy Weed Online | Cannabis & Hash Delivered – WietStore
 
-> Canonical page: https://bestwiets.com/en/ · Language: English · Updated: 2026-11-12 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
+> Canonical page: https://bestwiets.com/en/ · Language: English · Updated: 2026-12-10 · Source: generated from the same data as the HTML page · Maintainer: WietStore (bestwiets@outlook.com)
 
 Buy weed and hash online at WietStore: premium cannabis, hash and oil, discreetly delivered across NL, Belgium & Germany. Pay by bank, Bitcoin or USDT.
+
+WIET KOPEN BIJ WIETSTORE | BESTWIET
+
+WIET KOPEN
+
+        ![](https://bestwiets.com/images/brand-logo.png)
+        WIETSTORE
+
+Wiet & Hasj | 100% Amsterdamse Coffeeshopkwaliteit | Veilig & Discreet Bezorgd
 
 # Buy weed and order cannabis online at WietStore
 

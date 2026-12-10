@@ -87,6 +87,9 @@ def _de_home_body():
         "".join('<li><a href="/%s">%s</a></li>' % (esc(b["slug"]), esc(b["title"])) for b in BLOG if b.get("lang") == "de"),
         d["faq_h2"], "".join("<h3>%s</h3><p>%s</p>" % (q, a) for q, a in d["faq"]), d["note"])
 
+_hero = re.search(r"function pageHome\(\)\{\n  return `\n(.*?)\n\n  <section style=\"padding-top:32px", TEMPLATE, re.S)
+HOME_HERO = _hero.group(1) + "\n" if _hero and "${" not in _hero.group(1) else ""
+
 def product_meta_desc_de(p):  # mirrors _metaDescDe() in index.html
     first = DESC_DE.get(p["slug"], p["desc"]).split(". ")[0].strip().rstrip(".")
     md = "%s kaufen bei WietStore. %s. Diskret geliefert nach Deutschland, Österreich & in die Schweiz." % (p["name"], first)
@@ -552,6 +555,12 @@ def page_body(key, lang="nl"):
         return _terms_body(lang)
     if key == "home" and lang == "de":
         return _de_home_body()
+    if key == "home" and lang in ("nl", "en"):
+        # same static top bar + hero the app renders first: painted without waiting for JavaScript (LCP)
+        return HOME_HERO + _page_body_plain(key, lang)
+    return _page_body_plain(key, lang)
+
+def _page_body_plain(key, lang):
     h1, paras = PAGE_CONTENT[lang][key]
     html = '<section class="pr"><h1>%s</h1>' % h1
     html += "".join("<p>%s</p>" % para for para in paras)
