@@ -22,6 +22,9 @@ PRICE_VALID_UNTIL = "%d-12-31" % (datetime.date.today().year + 1)  # keeps Produ
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TEMPLATE = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+DATA_JS = open(os.path.join(ROOT, "assets", "site-data.js"), encoding="utf-8").read()
+SRC = TEMPLATE + "\n" + DATA_JS   # app template + site data: where the data arrays are read from
+DATA_VER = hashlib.sha1(DATA_JS.encode("utf-8")).hexdigest()[:10]
 
 # Content-stable <lastmod>: a page's sitemap date only advances when ITS content
 # actually changes (not on every rebuild). Prevents "everything changed today"
@@ -44,13 +47,13 @@ def esc(s):
     return (str(s).replace("&", "&amp;").replace("<", "&lt;")
             .replace(">", "&gt;").replace('"', "&quot;"))
 
-DESC_DE = json.loads(re.search(r"const DESC_DE = (\{.*?\});\n", TEMPLATE, re.S).group(1))
-ATTR_DE = json.loads(re.search(r"const ATTR_DE = (\{.*?\});\n", TEMPLATE, re.S).group(1))
-CAT_DE = json.loads(re.search(r"const CAT_DE = (\{.*?\});\n", TEMPLATE, re.S).group(1))
-CHROME_DE = json.loads(re.search(r"const _CHROME_DE = (\{.*?\});\n", TEMPLATE, re.S).group(1))
+DESC_DE = json.loads(re.search(r"const DESC_DE = (\{.*?\});\n", SRC, re.S).group(1))
+ATTR_DE = json.loads(re.search(r"const ATTR_DE = (\{.*?\});\n", SRC, re.S).group(1))
+CAT_DE = json.loads(re.search(r"const CAT_DE = (\{.*?\});\n", SRC, re.S).group(1))
+CHROME_DE = json.loads(re.search(r"const _CHROME_DE = (\{.*?\});\n", SRC, re.S).group(1))
 
 def _src_json(name):
-    return json.loads(re.search(r"const %s = (\{.*?\});\n" % name, TEMPLATE, re.S).group(1))
+    return json.loads(re.search(r"const %s = (\{.*?\});\n" % name, SRC, re.S).group(1))
 DE_HOME, SHOP_TEXT, RETURNS, TERMS, SEO_DE = (_src_json(n) for n in ("DE_HOME", "SHOP_TEXT", "RETURNS", "TERMS", "SEO_DE"))
 DE_PAGES = ["returns", "voorwaarden"]          # German-only localized pages (/de/returns, /de/voorwaarden)
 def _alts_de_page(key):
@@ -116,10 +119,10 @@ def extract_array(html, name):
     arr, _ = json.JSONDecoder().raw_decode(html, i)
     return arr
 
-PRODUCTS = extract_array(TEMPLATE, "PRODUCTS")
-BLOG = extract_array(TEMPLATE, "BLOG")
-CITY = extract_array(TEMPLATE, "CITY")
-WEIGHT_LADDER = extract_array(TEMPLATE, "WEIGHT_LADDER")
+PRODUCTS = extract_array(SRC, "PRODUCTS")
+BLOG = extract_array(SRC, "BLOG")
+CITY = extract_array(SRC, "CITY")
+WEIGHT_LADDER = extract_array(SRC, "WEIGHT_LADDER")
 def _jsround(x):  # same result as JS Math.round(x*100)/100 in index.html
     return math.floor(x * 100 + 0.5) / 100
 for _p in PRODUCTS:  # mirrors the hydration in index.html
@@ -294,6 +297,7 @@ def write_route(out_path, title, desc, path, og_image, jsonld, alts=None, lang="
     # still get the interactive version — this block is purely for first paint + SEO.
     app = "<!--APP:START-->\n" + (body or "") + "\n<!--APP:END-->"
     html = APP_MARKER.sub(lambda m: app, html)
+    html = re.sub(r"/assets/site-data\.js\?v=[0-9a-z]*", "/assets/site-data.js?v=" + DATA_VER, html)
     if lang != "nl":
         html = html.replace('<html lang="nl">', '<html lang="%s">' % lang, 1)
     if lang == "de":
