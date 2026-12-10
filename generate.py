@@ -277,7 +277,7 @@ def seo_block(title, desc, path, og_image, jsonld, alts=None):
         '<meta name="twitter:image" content="%s">' % og_image,
     ]
     if path in ("/", "/en/"):   # homepage hero background is the LCP element: fetch it early
-        lines.append('<link rel="preload" as="image" href="/images/2026/02/Background-Banner.jpg" fetchpriority="high">')
+        lines.append('<link rel="preload" as="image" href="/images/2026/02/Background-Banner.webp" type="image/webp" fetchpriority="high">')
     for hl, href in (alts or []):
         lines.append('<link rel="alternate" hreflang="%s" href="%s%s">' % (hl, SITE, href))
     for j in jsonld:
